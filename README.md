@@ -59,8 +59,8 @@ I'm an **Information Technology Engineer** and **Full-Stack Developer**. I speci
 ### 📊 GitHub Stats
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=JoseGmz11&show_icons=true&theme=radical&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JoseGmz11&layout=compact&langs_count=6&theme=radical" alt="Top Languages" />
+  <img height="180em" src="https://github-readme-stats-mu-seven-32.vercel.app/api?username=JoseGmz11&show_icons=true&theme=radical&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+  <img height="180em" src="https://github-readme-stats-mu-seven-32.vercel.app/api/top-langs/?username=JoseGmz11&layout=compact&langs_count=6&theme=radical" alt="Top Languages" />
 </div>
 
 <div align="center">
@@ -68,5 +68,5 @@ I'm an **Information Technology Engineer** and **Full-Stack Developer**. I speci
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=JoseGmz11&theme=redical&hide_border=true" alt="Activity Graph" />
+  <img src="https://github-readme-stats-mu-seven-32.vercel.app/api/top-langs/?username=JoseGmz11&layout=compact&langs_count=6&theme=radical" alt="Activity Graph" />
 </div>
