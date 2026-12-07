@@ -64,5 +64,9 @@ I'm an **Information Technology Engineer** and **Full-Stack Developer**. I speci
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=JoseGmz11&theme=radical&hide_border=false" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=JoseGmz11&theme=radical" alt="GitHub Streak" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=JoseGmz11&theme=redical&hide_border=true" alt="Activity Graph" />
 </div>
