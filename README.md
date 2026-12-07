@@ -59,5 +59,10 @@ I'm an **Information Technology Engineer** and **Full-Stack Developer**. I speci
 ### 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=JoseGmz11&show_icons=true&theme=radical" alt="Estadísticas de GitHub" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=JoseGmz11&show_icons=true&theme=radical&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JoseGmz11&layout=compact&langs_count=6&theme=radical" alt="Top Languages" />
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=JoseGmz11&theme=radical&hide_border=false" alt="GitHub Streak" />
 </div>
